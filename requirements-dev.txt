@@ -1,0 +1,4 @@
+# Só para os testes (tests/) e a comparação de ω(G) com o networkx; os resultados do TCC não dependem destes pacotes.
+-r requirements.txt
+networkx==3.7
+pytest==9.2.0

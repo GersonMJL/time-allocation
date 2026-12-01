@@ -1,0 +1,61 @@
+familia,turmas,instancia,semente,algoritmo,conflitos_csv,conflitos_recontados,horarios_csv,horarios_recontados,cores_consecutivas,propria,ok
+Benchmark,60,0,102,Guloso,0,0,9,9,True,True,True
+Benchmark,60,0,102,DSATUR,0,0,9,9,True,True,True
+Benchmark,60,1,1102,Guloso,0,0,8,8,True,True,True
+Benchmark,60,1,1102,DSATUR,0,0,8,8,True,True,True
+Benchmark,60,2,2102,Guloso,0,0,11,11,True,True,True
+Benchmark,60,2,2102,DSATUR,0,0,11,11,True,True,True
+Benchmark,60,3,3102,Guloso,0,0,8,8,True,True,True
+Benchmark,60,3,3102,DSATUR,0,0,8,8,True,True,True
+Benchmark,60,4,4102,Guloso,0,0,9,9,True,True,True
+Benchmark,60,4,4102,DSATUR,0,0,9,9,True,True,True
+Benchmark,100,0,142,Guloso,0,0,8,8,True,True,True
+Benchmark,100,0,142,DSATUR,0,0,8,8,True,True,True
+Benchmark,100,1,1142,Guloso,0,0,11,11,True,True,True
+Benchmark,100,1,1142,DSATUR,0,0,11,11,True,True,True
+Benchmark,100,2,2142,Guloso,0,0,9,9,True,True,True
+Benchmark,100,2,2142,DSATUR,0,0,9,9,True,True,True
+Benchmark,100,3,3142,Guloso,0,0,12,12,True,True,True
+Benchmark,100,3,3142,DSATUR,0,0,12,12,True,True,True
+Benchmark,100,4,4142,Guloso,0,0,9,9,True,True,True
+Benchmark,100,4,4142,DSATUR,0,0,9,9,True,True,True
+Benchmark,140,0,182,Guloso,0,0,9,9,True,True,True
+Benchmark,140,0,182,DSATUR,0,0,9,9,True,True,True
+Benchmark,140,1,1182,Guloso,0,0,9,9,True,True,True
+Benchmark,140,1,1182,DSATUR,0,0,9,9,True,True,True
+Benchmark,140,2,2182,Guloso,0,0,9,9,True,True,True
+Benchmark,140,2,2182,DSATUR,0,0,8,8,True,True,True
+Benchmark,140,3,3182,Guloso,0,0,10,10,True,True,True
+Benchmark,140,3,3182,DSATUR,0,0,10,10,True,True,True
+Benchmark,140,4,4182,Guloso,0,0,8,8,True,True,True
+Benchmark,140,4,4182,DSATUR,0,0,8,8,True,True,True
+Família densa,60,0,6060,Guloso,0,0,20,20,True,True,True
+Família densa,60,0,6060,DSATUR,0,0,19,19,True,True,True
+Família densa,60,1,8060,Guloso,0,0,18,18,True,True,True
+Família densa,60,1,8060,DSATUR,0,0,17,17,True,True,True
+Família densa,60,2,15060,Guloso,0,0,18,18,True,True,True
+Família densa,60,2,15060,DSATUR,0,0,18,18,True,True,True
+Família densa,60,3,22060,Guloso,0,0,20,20,True,True,True
+Família densa,60,3,22060,DSATUR,0,0,19,19,True,True,True
+Família densa,60,4,26060,Guloso,0,0,19,19,True,True,True
+Família densa,60,4,26060,DSATUR,0,0,17,17,True,True,True
+Família densa,100,0,12100,Guloso,0,0,18,18,True,True,True
+Família densa,100,0,12100,DSATUR,0,0,17,17,True,True,True
+Família densa,100,1,13100,Guloso,0,0,19,19,True,True,True
+Família densa,100,1,13100,DSATUR,0,0,18,18,True,True,True
+Família densa,100,2,15100,Guloso,0,0,19,19,True,True,True
+Família densa,100,2,15100,DSATUR,0,0,18,18,True,True,True
+Família densa,100,3,17100,Guloso,0,0,19,19,True,True,True
+Família densa,100,3,17100,DSATUR,0,0,18,18,True,True,True
+Família densa,100,4,22100,Guloso,0,0,21,21,True,True,True
+Família densa,100,4,22100,DSATUR,0,0,20,20,True,True,True
+Família densa,140,0,5140,Guloso,0,0,20,20,True,True,True
+Família densa,140,0,5140,DSATUR,0,0,19,19,True,True,True
+Família densa,140,1,10140,Guloso,0,0,19,19,True,True,True
+Família densa,140,1,10140,DSATUR,0,0,17,17,True,True,True
+Família densa,140,2,15140,Guloso,0,0,19,19,True,True,True
+Família densa,140,2,15140,DSATUR,0,0,18,18,True,True,True
+Família densa,140,3,17140,Guloso,0,0,18,18,True,True,True
+Família densa,140,3,17140,DSATUR,0,0,17,17,True,True,True
+Família densa,140,4,20140,Guloso,0,0,21,21,True,True,True
+Família densa,140,4,20140,DSATUR,0,0,20,20,True,True,True

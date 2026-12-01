@@ -1,0 +1,25 @@
+familia,turmas,orcamento,metodo_a,metodo_b,pares,ambos_viaveis,so_a_viavel,so_b_viavel,nenhum_viavel,resultado_identico
+Benchmark,60,K,VNS (F),Reinícios,100,59,19,2,20,
+Benchmark,60,K+1,VNS (F),Reinícios,100,97,1,2,0,
+Benchmark,100,K,VNS (F),Reinícios,100,51,20,5,24,
+Benchmark,100,K+1,VNS (F),Reinícios,100,89,7,0,4,
+Benchmark,140,K,VNS (F),Reinícios,100,12,45,3,40,
+Benchmark,140,K+1,VNS (F),Reinícios,100,82,15,3,0,
+Família densa,60,K,VNS (F),Reinícios,50,2,14,3,31,
+Família densa,60,K-1,VNS (F),Reinícios,50,0,4,2,44,
+Família densa,100,K,VNS (F),Reinícios,50,1,2,0,47,
+Família densa,100,K-1,VNS (F),Reinícios,50,0,0,0,50,
+Família densa,140,K,VNS (F),Reinícios,50,0,0,0,50,
+Família densa,140,K-1,VNS (F),Reinícios,50,0,0,0,50,
+Benchmark,60,K,VNS (F),VNS (C),100,78,0,0,22,100.0
+Benchmark,60,K+1,VNS (F),VNS (C),100,98,0,0,2,98.0
+Benchmark,100,K,VNS (F),VNS (C),100,71,0,0,29,100.0
+Benchmark,100,K+1,VNS (F),VNS (C),100,96,0,0,4,100.0
+Benchmark,140,K,VNS (F),VNS (C),100,57,0,0,43,100.0
+Benchmark,140,K+1,VNS (F),VNS (C),100,97,0,0,3,100.0
+Família densa,60,K,VNS (F),VNS (C),50,16,0,0,34,50.0
+Família densa,60,K-1,VNS (F),VNS (C),50,4,0,0,46,50.0
+Família densa,100,K,VNS (F),VNS (C),50,3,0,0,47,50.0
+Família densa,100,K-1,VNS (F),VNS (C),50,0,0,0,50,50.0
+Família densa,140,K,VNS (F),VNS (C),50,0,0,0,50,50.0
+Família densa,140,K-1,VNS (F),VNS (C),50,0,0,0,50,50.0

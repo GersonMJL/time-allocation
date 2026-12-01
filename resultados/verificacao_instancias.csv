@@ -1,0 +1,32 @@
+familia,turmas,indice,semente,arestas,arestas_iguais_ao_gerador,semente_igual_csv,arestas_igual_csv,grau_maximo_igual_csv,densidade_igual_csv,omega_igual_csv,ok
+Exemplo ilustrativo,120,0,42,683,True,True,True,True,True,True,True
+Benchmark,60,0,102,349,True,True,True,True,True,True,True
+Benchmark,60,1,1102,321,True,True,True,True,True,True,True
+Benchmark,60,2,2102,327,True,True,True,True,True,True,True
+Benchmark,60,3,3102,317,True,True,True,True,True,True,True
+Benchmark,60,4,4102,329,True,True,True,True,True,True,True
+Benchmark,100,0,142,554,True,True,True,True,True,True,True
+Benchmark,100,1,1142,603,True,True,True,True,True,True,True
+Benchmark,100,2,2142,538,True,True,True,True,True,True,True
+Benchmark,100,3,3142,547,True,True,True,True,True,True,True
+Benchmark,100,4,4142,604,True,True,True,True,True,True,True
+Benchmark,140,0,182,866,True,True,True,True,True,True,True
+Benchmark,140,1,1182,780,True,True,True,True,True,True,True
+Benchmark,140,2,2182,860,True,True,True,True,True,True,True
+Benchmark,140,3,3182,829,True,True,True,True,True,True,True
+Benchmark,140,4,4182,709,True,True,True,True,True,True,True
+Família densa,60,0,6060,1012,True,True,True,True,True,True,True
+Família densa,60,1,8060,942,True,True,True,True,True,True,True
+Família densa,60,2,15060,937,True,True,True,True,True,True,True
+Família densa,60,3,22060,990,True,True,True,True,True,True,True
+Família densa,60,4,26060,885,True,True,True,True,True,True,True
+Família densa,100,0,12100,1647,True,True,True,True,True,True,True
+Família densa,100,1,13100,1858,True,True,True,True,True,True,True
+Família densa,100,2,15100,1643,True,True,True,True,True,True,True
+Família densa,100,3,17100,1608,True,True,True,True,True,True,True
+Família densa,100,4,22100,1951,True,True,True,True,True,True,True
+Família densa,140,0,5140,2704,True,True,True,True,True,True,True
+Família densa,140,1,10140,2529,True,True,True,True,True,True,True
+Família densa,140,2,15140,2479,True,True,True,True,True,True,True
+Família densa,140,3,17140,2400,True,True,True,True,True,True,True
+Família densa,140,4,20140,2554,True,True,True,True,True,True,True
