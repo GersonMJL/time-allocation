@@ -1,0 +1,8 @@
+familia,turmas,grafos,permutacoes,grafos_com_k_variavel,perm_igual_original,perm_abaixo_original,perm_acima_original,perm_igual_omega,grafos_original_acima_omega_que_atingem_omega_em_alguma_perm,grafos_original_igual_omega_que_pioram_em_alguma_perm
+Exemplo ilustrativo,120,1,30,0,30,0,0,30,0,0
+Benchmark,60,5,150,0,150,0,0,150,0,0
+Benchmark,100,5,150,2,129,5,16,109,1,1
+Benchmark,140,5,150,2,119,14,17,117,1,1
+Família densa,60,5,150,2,124,26,0,0,0,0
+Família densa,100,5,150,5,82,49,19,35,3,0
+Família densa,140,5,150,5,84,63,3,47,4,0

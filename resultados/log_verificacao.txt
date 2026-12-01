@@ -1,0 +1,5 @@
+Instâncias: 31 regeneradas; 31 conferem com os CSVs; seleção da família densa igual a candidatas_densa.csv: True
+Construtivos: 60 de 60 colorações próprias e iguais aos CSVs
+VNS: recalculando 901 rodadas com 6 processos...
+VNS: 901 de 901 rodadas conferem; 521 viáveis, todas próprias: True
+RESULTADO: todas as verificações passaram

@@ -1,0 +1,13 @@
+familia,turmas,orcamento,execucoes,viaveis,viaveis_na_busca_local_inicial,viaveis_depois_das_perturbacoes,fracao_dos_sucessos_na_inicial,iteracao_primeira_viavel_mediana_apos_perturbacao,iteracao_primeira_viavel_max_apos_perturbacao,conflitos_mediana_apos_ls_inicial_nas_que_viabilizaram_depois,inviaveis_com_conflitos_mediana_apos_ls_inicial
+Benchmark,60,K,100,78,22,56,0.28205128205128205,9.0,44.0,1.0,2.0
+Benchmark,60,K+1,100,98,63,35,0.6428571428571429,5.0,44.0,1.0,1.5
+Benchmark,100,K,100,71,34,37,0.4788732394366197,13.0,44.0,2.0,4.0
+Benchmark,100,K+1,100,96,72,24,0.75,8.5,44.0,1.0,2.0
+Benchmark,140,K,100,57,8,49,0.14035087719298245,24.0,45.0,2.0,4.0
+Benchmark,140,K+1,100,97,41,56,0.422680412371134,11.5,38.0,1.0,1.0
+Família densa,60,K,50,16,0,16,0.0,21.0,43.0,4.0,4.0
+Família densa,60,K-1,50,4,0,4,0.0,24.5,34.0,4.0,6.0
+Família densa,100,K,50,3,0,3,0.0,36.0,42.0,5.0,7.0
+Família densa,100,K-1,50,0,0,0,,,,,9.5
+Família densa,140,K,50,0,0,0,,,,,8.5
+Família densa,140,K-1,50,0,0,0,,,,,13.0
