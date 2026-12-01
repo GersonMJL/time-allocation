@@ -7,8 +7,12 @@ Itens do parecer:
   40  origem dos sucessos da VNS: busca local inicial (ls_inicial_conflitos = 0) ou depois das perturbações.
   20  taxa de aceitação das candidatas da família densa por tamanho, com a lista das sementes rejeitadas.
 
+  22  figura-resumo da comparação entre a VNS e os reinícios aleatórios (só se experimentos_rodadas.csv,
+      gerado por experimentos_parecer.py, já existir).
+
 Lê resultados/{rodadas_vns,rodadas_vns_densa,construtivos,construtivos_densa,candidatas_densa,resumo_benchmark,
-resumo_densa}.csv e grava apenas arquivos novos em resultados/ (nenhum arquivo existente é sobrescrito).
+resumo_densa}.csv e grava apenas arquivos novos em resultados/ (nenhum arquivo da execução original é
+sobrescrito).
 
 Uso: python analises_parecer.py
 """
@@ -243,6 +247,50 @@ def aceitacao_candidatas(candidatas):
     return pd.DataFrame(linhas)
 
 
+# ---------------------------------------------------------------------------------------------
+# Item 22/40 (figura): VNS contra reinícios aleatórios, a partir de experimentos_rodadas.csv
+# ---------------------------------------------------------------------------------------------
+
+def figura_reinicios(arquivo='figura_vns_vs_reinicios.png'):
+    """Halteres: proporção de execuções viáveis da VNS e dos reinícios aleatórios com o mesmo orçamento de
+    avaliações, por família, tamanho e número de horários. Só é desenhada se experimentos_rodadas.csv existir."""
+    origem = PASTA / 'experimentos_rodadas.csv'
+    if not origem.exists():
+        return
+    rodadas = pd.read_csv(origem)
+    rodadas = rodadas[rodadas['metodo'].isin(['VNS (F)', 'Reinícios'])]
+    taxa = rodadas.groupby(['familia', 'turmas', 'orcamento', 'metodo'], sort=False)['viavel'].mean().unstack()
+    ordem = [(f, n, o) for f, orcs in (('Benchmark', ('K', 'K+1')), ('Família densa', ('K', 'K-1')))
+             for o in orcs for n in (60, 100, 140)]
+    taxa = taxa.loc[ordem]
+    plt.style.use('seaborn-v0_8-whitegrid')
+    fig, ax = plt.subplots(figsize=(6.5, 5.2))
+    y = np.arange(len(taxa))[::-1]
+    vns, rein = 100 * taxa['VNS (F)'].to_numpy(), 100 * taxa['Reinícios'].to_numpy()
+    ax.hlines(y, np.minimum(vns, rein), np.maximum(vns, rein), color='#bbbbbb', linewidth=2, zorder=1)
+    ax.scatter(rein, y, s=46, marker='s', color='#666666', edgecolor='white', linewidth=0.8, zorder=3,
+               label='Reinícios aleatórios (mesmo orçamento de avaliações)')
+    ax.scatter(vns, y, s=46, marker='o', color='#2f6fdb', edgecolor='white', linewidth=0.8, zorder=4,
+               label='VNS')
+    for yi, v, r in zip(y, vns, rein):
+        ax.text(max(v, r) + 2, yi, f'{fmt(v)}% × {fmt(r)}%', va='center', fontsize=7.5, color='#333333')
+    rotulos = [f"{'Benchmark' if f == 'Benchmark' else 'Densa'} · {n} turmas · {NOMES_ORCAMENTO[o]}"
+               for f, n, o in taxa.index]
+    ax.set_yticks(y, rotulos, fontsize=8)
+    ax.axhline(5.5, color='#888888', linewidth=0.8)
+    ax.set(xlim=(-3, 125), xlabel='Execuções viáveis (%)',
+           title='VNS e reinícios aleatórios com o mesmo orçamento')
+    ax.set_xticks(range(0, 101, 20))
+    ax.grid(axis='y', visible=False)
+    ax.legend(loc='upper center', bbox_to_anchor=(0.5, -0.12), ncol=1, frameon=False, fontsize=8)
+    fig.tight_layout()
+    fig.text(0.5, -0.03, 'Rótulos: VNS × reinícios. Benchmark: 100 execuções por linha; família densa: 50.',
+             ha='center', fontsize=7.5, color='#555555')
+    fig.savefig(PASTA / arquivo, dpi=200, bbox_inches='tight')
+    plt.close(fig)
+    ARQUIVOS_NOVOS.append(arquivo)
+
+
 def main():
     por_inst, sucessos = [], []
     dados = {}
@@ -284,6 +332,8 @@ def main():
     rejeitadas['motivo'] = np.where(rejeitadas['k_guloso'] == rejeitadas['omega'],
                                     'guloso = ω(G) (já ótimo)', 'outro')
     gravar_csv(rejeitadas, 'candidatas_densa_rejeitadas.csv')
+
+    figura_reinicios()
 
     pd.set_option('display.width', 250, 'display.max_columns', 30)
     print(resumo_completo.drop(columns=['taxas_por_instancia']).round(3).to_string(index=False))
